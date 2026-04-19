@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Claude Training Assistant</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: #f9f9f9;
+      color: #1a1a1a;
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 740px;
+      margin: 60px auto;
+      padding: 48px 40px;
+      background: #fff;
+      border-radius: 8px;
+      border: 1px solid #e5e5e5;
+    }
+    h1 { font-size: 1.6rem; margin-bottom: 4px; }
+    .meta { color: #888; font-size: 0.875rem; margin-bottom: 36px; }
+    h2 { font-size: 1rem; font-weight: 600; margin-top: 28px; margin-bottom: 8px; }
+    p  { margin-bottom: 12px; color: #333; }
+    ul { padding-left: 20px; margin-bottom: 12px; color: #333; }
+    ul li { margin-bottom: 4px; }
+    a  { color: #0071e3; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    hr { border: none; border-top: 1px solid #eee; margin: 32px 0; }
+    .footer { font-size: 0.8rem; color: #aaa; margin-top: 36px; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <h1>Privacy Policy</h1>
+  <p class="meta">Claude Training Assistant &nbsp;·&nbsp; Last updated: April 2026</p>
+
+  <h2>1. Overview</h2>
+  <p>
+    Claude Training Assistant ("the Application") is a personal tool that connects to the WHOOP API
+    to retrieve the user's own fitness and health data for the purpose of AI-assisted training
+    analysis and recommendations. The Application is not a commercial product and has no end-users
+    other than its developer/owner.
+  </p>
+
+  <h2>2. Data Collected</h2>
+  <p>The Application requests access to the following WHOOP data scopes on behalf of the authenticated user:</p>
+  <ul>
+    <li>Recovery data (recovery score, HRV, resting heart rate)</li>
+    <li>Sleep data (sleep performance, sleep stages)</li>
+    <li>Workout and strain data (activity type, heart rate zones)</li>
+    <li>Physiological cycle data (daily strain)</li>
+    <li>Basic profile information (name, email)</li>
+  </ul>
+
+  <h2>3. How Data Is Used</h2>
+  <p>
+    All data retrieved from the WHOOP API is used exclusively by the account owner for personal
+    training optimization. Specifically, the data is analyzed by an AI assistant (Claude by Anthropic)
+    to generate training recommendations, weekly summaries, and lifestyle tips tailored to the user's
+    fitness goals.
+  </p>
+  <p>Data is never used for advertising, profiling, or any commercial purpose.</p>
+
+  <h2>4. Data Storage</h2>
+  <p>
+    OAuth access and refresh tokens are stored locally on the user's own device in a file named
+    <code>.whoop_token.json</code>. No fitness data is persisted to disk — API responses are
+    processed in memory and discarded after the session.
+  </p>
+
+  <h2>5. Data Sharing</h2>
+  <p>
+    No data is shared with any third party, sold, or transmitted to external servers beyond what
+    is inherent to:
+  </p>
+  <ul>
+    <li>The WHOOP API (to fetch the authenticated user's own data)</li>
+    <li>The Anthropic Claude API (to generate analysis — subject to Anthropic's
+      <a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>)
+    </li>
+  </ul>
+
+  <h2>6. Data Retention</h2>
+  <p>
+    No health or fitness data is retained by the Application beyond an active session. The user may
+    delete the locally stored token file at any time to revoke access. Access can also be revoked
+    directly through the WHOOP app under Settings → Connected Apps.
+  </p>
+
+  <h2>7. Security</h2>
+  <p>
+    OAuth 2.0 with PKCE is used for authentication. Tokens are stored only on the local device
+    of the account owner and are never transmitted to any server other than the WHOOP API.
+  </p>
+
+  <h2>8. User Rights</h2>
+  <p>
+    As this Application accesses only the data of its own developer/owner, all rights regarding
+    access, correction, and deletion are exercised directly through the WHOOP platform.
+  </p>
+
+  <h2>9. Contact</h2>
+  <p>
+    This is a personal, non-commercial application. For questions regarding data handling within
+    WHOOP, please refer to
+    <a href="https://www.whoop.com/us/en/legal/privacy-policy/" target="_blank" rel="noopener">
+      WHOOP's official Privacy Policy
+    </a>.
+  </p>
+
+  <hr />
+  <p class="footer">Claude Training Assistant is an independent personal project and is not affiliated with WHOOP Inc. or Anthropic.</p>
+
+</div>
+</body>
+</html>
